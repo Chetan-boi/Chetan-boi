@@ -37,6 +37,12 @@
   <img width="85%" src="profile-3d-contrib/calendar.svg" alt="3D contribution calendar, last six months" />
 </p>
 
+<p align="center">
+  <a href="https://hackatime.hackclub.com/@Chetan-boi">
+    <img width="85%" src="hackatime/card.svg" alt="My coding time, daily activity and languages, tracked on Hackatime" />
+  </a>
+</p>
+
 ## Featured Projects
 
 * 🛵 [iQube Companion](https://github.com/Chetan-boi/iQube-companion) · [website](https://iqube-companion.chetan140209.workers.dev) - Your TVS scooter's battery, range and charging, live on your Mac

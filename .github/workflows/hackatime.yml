@@ -1,0 +1,29 @@
+name: Hackatime card
+
+on:
+  schedule:
+    - cron: "11 19 * * *"   # daily, 00:41 IST
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: hackatime-card
+  cancel-in-progress: true
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Draw the card
+        env:
+          USERNAME: ${{ github.repository_owner }}
+        run: python3 .github/scripts/hackatime_card.py hackatime/card.svg
+
+      - uses: stefanzweifel/git-auto-commit-action@v7
+        with:
+          commit_message: "chore: update Hackatime card"
+          file_pattern: hackatime/card.svg
