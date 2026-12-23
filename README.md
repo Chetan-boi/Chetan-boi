@@ -29,7 +29,6 @@
 </p>
 
 <p align="center">
-  <img height="150" src="https://streak-stats.demolab.com?user=Chetan-boi&theme=github-dark&hide_border=true" />
   <img height="150" src="https://leetcard.jacoblin.cool/Chetan_boi?theme=dark&font=Inter&border=0&radius=6" />
 </p>
 
